@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Rahim Shah Ziar | Premium Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --bg:#0b0b0f;
+    --card:#11131a;
+    --text:#ffffff;
+    --muted:#b7bcc8;
+    --accent:#4da3ff;
+    --glass:rgba(255,255,255,0.08);
+    --border:rgba(255,255,255,0.08);
+}
+
+body{
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top,#1a2238,#0b0b0f 60%);
+    color:var(--text);
+    line-height:1.6;
+}
+
+/* ===== NAV ===== */
+nav{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    padding:18px 8%;
+    backdrop-filter: blur(14px);
+    background:rgba(11,11,15,0.55);
+    border-bottom:1px solid var(--border);
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:28px;
+    list-style:none;
+}
+
+nav a{
+    color:var(--text);
+    text-decoration:none;
+    font-weight:600;
+    padding:10px 16px;
+    border-radius:12px;
+    transition:.35s ease;
+}
+
+nav a:hover{
+    background:var(--glass);
+    transform:translateY(-3px);
+    box-shadow:0 0 18px rgba(77,163,255,.25);
+}
+
+/* ===== HERO ===== */
+#hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+}
+
+#hero h1{
+    font-size:clamp(3rem,7vw,6rem);
+    font-weight:800;
+    letter-spacing:-2px;
+}
+
+#hero h2{
+    font-size:clamp(1.3rem,3vw,2rem);
+    color:var(--accent);
+    margin-top:14px;
+}
+
+#hero p{
+    max-width:780px;
+    margin-top:24px;
+    font-size:1.1rem;
+    color:var(--muted);
+}
+
+#hero img{
+    width:190px;
+    height:190px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-top:35px;
+    border:3px solid rgba(255,255,255,0.12);
+    box-shadow:0 25px 60px rgba(0,0,0,.45);
+    transition:.4s;
+}
+
+#hero img:hover{
+    transform:scale(1.06);
+}
+
+.hero-btns{
+    margin-top:35px;
+    display:flex;
+    gap:18px;
+    flex-wrap:wrap;
+}
+
+.hero-btns a{
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:14px;
+    font-weight:700;
+    transition:.35s;
+}
+
+.btn-primary{
+    background:var(--accent);
+    color:white;
+}
+
+.btn-secondary{
+    border:1px solid var(--border);
+    color:white;
+    background:var(--glass);
+}
+
+.hero-btns a:hover{
+    transform:translateY(-4px);
+}
+
+/* ===== SECTIONS ===== */
+section{
+    padding:110px 8%;
+}
+
+.section-title{
+    font-size:clamp(2rem,4vw,3.5rem);
+    margin-bottom:50px;
+    text-align:center;
+    letter-spacing:-1px;
+}
+
+/* ===== ABOUT ===== */
+#about p{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+    color:var(--muted);
+    font-size:1.08rem;
+}
+
+/* ===== SERVICES ===== */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:24px;
+}
+
+.card{
+    background:var(--card);
+    border:1px solid var(--border);
+    border-radius:24px;
+    padding:30px;
+    transition:.35s;
+    box-shadow:0 20px 50px rgba(0,0,0,.2);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 60px rgba(77,163,255,.15);
+}
+
+/* ===== PROJECTS ===== */
+.project-image{
+    width:100%;
+    height:180px;
+    border-radius:18px;
+    background:linear-gradient(135deg,#1b3d6d,#0f172a);
+    margin-bottom:18px;
+}
+
+/* ===== CONTACT ===== */
+#contact{
+    text-align:center;
+}
+
+#contact a{
+    display:inline-block;
+    margin-top:22px;
+    padding:14px 30px;
+    border-radius:14px;
+    background:var(--accent);
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    transition:.35s;
+}
+
+#contact a:hover{
+    transform:translateY(-4px);
+}
+
+/* ===== FOOTER ===== */
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid var(--border);
+    color:var(--muted);
+}
+
+/* ===== MOBILE ===== */
+@media(max-width:768px){
+    nav ul{
+        flex-wrap:wrap;
+        gap:14px;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="hero">
+    <h1>Rahim Shah Ziar</h1>
+    <h2>Premium Web & Mobile Developer</h2>
+    <p>
+        I craft elegant, high-performance digital experiences with modern web technologies,
+        premium UI systems, and conversion-focused interfaces for businesses and brands.
+    </p>
+    <img src="imeges/12.jpg" alt="Rahim Shah Ziar">
+
+    <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Work</a>
+        <a href="#contact" class="btn-secondary">Hire Me</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About</h2>
+    <p>
+        I am a passionate developer focused on building premium websites,
+        responsive landing pages, portfolio systems, and mobile UI experiences.
+        My work combines clean code, smooth interaction design, and business-focused UX.
+    </p>
+</section>
+
+<section id="services">
+    <h2 class="section-title">Services</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Modern responsive websites with premium UI and performance.</p>
+        </div>
+        <div class="card">
+            <h3>Landing Pages</h3>
+            <p>High-converting pages designed for leads and sales.</p>
+        </div>
+        <div class="card">
+            <h3>Mobile UI</h3>
+            <p>Elegant Flutter and mobile application interfaces.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Selected Work</h2>
+    <div class="grid">
+        <div class="card">
+            <div class="project-image"></div>
+            <h3>Business Portfolio</h3>
+            <p>Luxury portfolio website with premium CTA flow.</p>
+        </div>
+        <div class="card">
+            <div class="project-image"></div>
+            <h3>Startup Landing</h3>
+            <p>Modern SaaS landing page with conversion sections.</p>
+        </div>
+        <div class="card">
+            <div class="project-image"></div>
+            <h3>Mobile Dashboard UI</h3>
+            <p>Dark mode app dashboard with analytics cards.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Let’s Build Something Great</h2>
+    <p>Need a premium website or mobile UI for your brand?</p>
+    <a href="https://wa.me/93787194941" target="_blank">Start a Project</a>
+</section>
+
+<footer>
+    © 2026 Rahim Shah Ziar — Premium Portfolio
+</footer>
+
+</body>
+</html>
